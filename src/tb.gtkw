@@ -1,0 +1,39 @@
+[*]
+[*] GTKWave Analyzer v3.3.104 (w)1999-2020 BSI
+[*] Sat Jun 17 08:26:34 2023
+[*]
+[dumpfile] "/home/jesari/raspcloud/FPGA/SIMRETRO/a2ee/tb.vcd"
+[dumpfile_mtime] "Sat Jun 17 08:24:01 2023"
+[dumpfile_size] 3764091
+[savefile] "/home/jesari/raspcloud/FPGA/SIMRETRO/a2ee/tb.gtkw"
+[timestart] 25585
+[size] 1835 609
+[pos] 13 0
+*-9.849720 25586 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[treeopen] tb.
+[treeopen] tb.sys.
+[sst_width] 239
+[signals_width] 165
+[sst_expanded] 1
+[sst_vpaned_height] 149
+@28
+tb.sys.rom0.clk4x
+tb.sys.clk
+tb.sys.ck1M
+tb.sys.dskcntrl0.clk2x
+tb.sys.cclk
+tb.sys.we
+@22
+tb.sys.ca[15:0]
+@28
+tb.sys.introm
+tb.sys.nowrite
+@22
+tb.sys.ma[16:0]
+@29
+tb.sys.zsel
+@28
+tb.sys.rom0.sck
+tb.sys.rom0.csb
+[pattern_trace] 1
+[pattern_trace] 0

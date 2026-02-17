@@ -1,0 +1,18 @@
+# VISUALIZERROOT = 'C:/questasim64_2024.1/win64/VisualizerRls'
+# USER = 'Mvm'
+# Siemens software version 2024.1 (Build on Feb  1 2024)
+# Unpublished work. Copyright 2024 Siemens
+
+# visualizer {+source_file+C:\msys64\home\Mvm\git\Apple2E128\mist-modules\sd_card.v}
+help
+# Usage:  help                 | This message.
+#         help commands        | Get a list of supported commands.
+#         help keystrokes      | Get a list of supported keystrokes.
+#         help <command>       | Get help on specific command.
+# Also see menu Help->Visualizer Documentation
+# Window layout 'Default' saved in file: C:/Users/Mvm/.visualizer/layout.xml
+# Start  : Sat Jun 22 23:01:44 2024
+# End    : Sat Jun 22 23:05:48 2024
+# VMSize : 321425408
+# VMPeak : 321425408
+# MaxRSS : 166227968
